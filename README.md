@@ -1,190 +1,138 @@
-\<!-- ================================================== -->
+![Profile Banner](https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:7C3AED&height=200&section=header&text=LUCIFER&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%7C%20CYBERSECURITY%20%7C%20ENGINEERING&descSize=15&descAlignY=60)
 
-\<!--                 LUCIFER / PROFILE                 -->
+<h1 align="center">Lucifer</h1>
 
-\<!-- ================================================== -->
+<p align="center">
+  <b>AI & Cybersecurity Developer</b>
+</p>
 
-\<div align="center">
+<p align="center">
+  Building intelligent systems. Exploring security. Engineering ideas.
+</p>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:7C3AED&height=220&section=header&text=LUCIFER&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=ENGINEERING%20INTELLIGENCE%20%7C%20SECURING%20THE%20DIGITAL%20WORLD&descSize=12&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:09090B,50:312E81,100:7C3AED\&height=220\&section=header\&text=LUCIFER\&fontSize=75\&fontColor=FFFFFF\&fontAlignY=38\&desc=ENGINEERING%20INTELLIGENCE%20%7C%20SECURING%20THE%20DIGITAL%20WORLD\&descSize=12\&descAlignY=58\&animation=fadeIn)" width="100%"/>
-
-### AI ENGINEER  ·  SECURITY ENTHUSIAST  ·  DEVELOPER
-
-*I don't just explore technology. I build with it.*
-
-\<br/>
-
-
-\
-
-
-\</div>
+<p align="center">
+  <a href="https://github.com/lucifer14333">
+    <img src="https://img.shields.io/badge/GitHub-Lucifer14333-181717?style=flat-square&logo=github" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/Focus-Cybersecurity-6366F1?style=flat-square" />
+</p>
 
 ---
 
-## `01` — WHO AM I?
+### 01 / ABOUT
 
-I'm Lucifer, an Artificial Intelligence & Data Science student with a strong interest in cybersecurity and intelligent systems.
+I'm Lucifer, an AI & Data Science student passionate about building intelligent applications and exploring cybersecurity.
 
-My work lives at the intersection of **Artificial Intelligence, Cybersecurity and Software Engineering.**
+I enjoy working at the intersection of software engineering, artificial intelligence and digital security.
 
-I enjoy understanding how systems work, identifying their weaknesses, and engineering solutions that make them smarter, safer and more efficient.
+My approach is simple: understand the technology, experiment with it, and turn ideas into practical solutions.
 
-```yaml
-name: Lucifer
-role: AI & Cybersecurity Developer
-education: B.Tech - Artificial Intelligence & Data Science
+```python
+class Developer:
 
-domains:
-  - Artificial Intelligence
-  - Machine Learning & Deep Learning
-  - Offensive Security
-  - Application Security
-  - Intelligent Automation
+    name = "Lucifer"
+    education = "B.Tech - AI & Data Science"
 
-philosophy: "Understand. Engineer. Innovate."
+    interests = [
+        "Artificial Intelligence",
+        "Cybersecurity",
+        "Machine Learning",
+        "Deep Learning",
+        "Automation",
+        "Software Engineering"
+    ]
+
+    philosophy = "Learn continuously. Build relentlessly."
 ```
 
 ---
 
-## `02` — AREAS OF INTEREST
+### 02 / WHAT I WORK ON
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-### ◈ Artificial Intelligence
-
-- Machine Learning
-- Deep Learning
-- Generative AI
-- Large Language Models
-- Computer Vision
-- Natural Language Processing
-
-\</td>
-\<td width="50%" valign="top">
-
-### ◈ Cybersecurity
-
-- Ethical Hacking
-- Web Application Security
-- Penetration Testing
-- Network Security
-- Digital Forensics
-- OSINT & Security Research
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
-
-### ◈ Engineering
-
-- Python Development
-- Backend Development
-- API Integration
-- Automation
-- Desktop Applications
-
-\</td>
-\<td width="50%" valign="top">
-
-### ◈ Innovation
-
-- AI-powered Applications
-- Edge AI & IoT
-- Intelligent Assistants
-- Security Automation
-- Experimental Projects
-
-\</td>
-\</tr>
-\</table>
+| DOMAIN | INTERESTS |
+|:---|:---|
+| AI & ML | Machine Learning, Deep Learning, LLMs, NLP |
+| Cybersecurity | Ethical Hacking, Web Security, Pentesting, OSINT |
+| Development | Python, APIs, Backend Engineering |
+| Innovation | Edge AI, IoT, Intelligent Automation |
 
 ---
 
-## `03` — TECHNOLOGY ARSENAL
+### 03 / TECH STACK
 
-\<div align="center">
+**Languages**
 
-**LANGUAGES**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 
-\<img src="[https://skillicons.dev/icons?i=python,java,js,c,html,css&theme=dark](https://skillicons.dev/icons?i=python,java,js,c,html,css\&theme=dark)" />
+**AI / Data Science**
 
-**AI / MACHINE LEARNING**
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
-\<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark](https://skillicons.dev/icons?i=tensorflow,pytorch,opencv\&theme=dark)" />
+**Security & Development Tools**
 
-**DEVELOPMENT & DATABASES**
-
-\<img src="[https://skillicons.dev/icons?i=fastapi,flask,nodejs,mysql,mongodb,react&theme=dark](https://skillicons.dev/icons?i=fastapi,flask,nodejs,mysql,mongodb,react\&theme=dark)" />
-
-**TOOLS & ENVIRONMENTS**
-
-\<img src="[https://skillicons.dev/icons?i=linux,kali,bash,powershell,git,github,vscode,docker&theme=dark](https://skillicons.dev/icons?i=linux,kali,bash,powershell,git,github,vscode,docker\&theme=dark)" />
-
-\</div>
-
----
-
-## `04` — SELECTED ENGINEERING PROJECTS
-
-> A collection of experiments, engineering challenges and practical implementations.
-
-| PROJECT                   | WHAT IT DOES                                                                         |
-| :------------------------ | :----------------------------------------------------------------------------------- |
-| **DEFENDX**               | AI-powered insider threat detection using behavioral analytics and machine learning. |
-| **PHISHOOKER**            | Machine learning-based phishing URL detection.                                       |
-| **FRIDAY AI**             | Voice-enabled intelligent assistant for smart home and laboratory automation.        |
-| **SHOPPINGGPT**           | AI-powered intelligent shopping assistant.                                           |
-| **SCAM ALERT ASSISTANT**  | AI-assisted scam identification and awareness.                                       |
-| **PPT AI**                | Gesture-based presentation control using computer vision.                            |
-| **SMART HOME AUTOMATION** | Edge AI and IoT automation using NVIDIA Jetson Nano.                                 |
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
 
-## `05` — GITHUB ACTIVITY
+### 04 / PROJECTS
 
-\<div align="center">
+A selection of systems and experiments I've worked on.
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=lucifer14333&show_icons=true&theme=transparent&hide_border=true&title_color=A78BFA&icon_color=8B5CF6&text_color=C4C4CC&rank_icon=github](https://github-readme-stats.vercel.app/api?username=lucifer14333\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=A78BFA\&icon_color=8B5CF6\&text_color=C4C4CC\&rank_icon=github)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=lucifer14333&layout=compact&theme=transparent&hide_border=true&title_color=A78BFA&text_color=C4C4CC](https://github-readme-stats.vercel.app/api/top-langs/?username=lucifer14333\&layout=compact\&theme=transparent\&hide_border=true\&title_color=A78BFA\&text_color=C4C4CC)" />
-
-\<br/>\<br/>
-
-\<img width="75%" src="[https://streak-stats.demolab.com?user=lucifer14333&theme=transparent&hide_border=true&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C4C4CC&dates=888888](https://streak-stats.demolab.com?user=lucifer14333\&theme=transparent\&hide_border=true\&ring=8B5CF6\&fire=A78BFA\&currStreakLabel=A78BFA\&sideLabels=C4C4CC\&dates=888888)" />
-
-\</div>
-
----
-
-## `06` — BEYOND THE CODE
-
-- Exploring new technologies and unconventional ideas.
-- Experimenting with AI and security research.
-- Building projects that combine creativity and engineering.
-- Learning through implementation, not just theory.
+| PROJECT | DESCRIPTION |
+|:---|:---|
+| **DefendX** | AI-powered insider threat detection platform. |
+| **Phishooker** | Intelligent phishing URL detection. |
+| **FRIDAY AI** | Voice-enabled smart home and lab assistant. |
+| **ShoppingGPT** | AI-powered shopping assistant. |
+| **PPT AI** | Hand gesture-based presentation control. |
+| **Scam Alert Assistant** | AI-assisted scam detection platform. |
+| **Smart Home Automation** | Edge AI and IoT using Jetson Nano. |
 
 ---
 
-## `07` — CONNECT
+### 05 / GITHUB STATISTICS
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=lucifer14333&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<a href="[https://github.com/lucifer14333](https://github.com/lucifer14333)"> \<img src="[https://img.shields.io/badge/GITHUB-Explore%20my%20work-7C3AED?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-Explore%20my%20work-7C3AED?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lucifer14333&layout=compact&theme=tokyonight&hide_border=true)
 
-\<br/>\<br/>
+![GitHub Streak](https://streak-stats.demolab.com?user=lucifer14333&theme=tokyonight&hide_border=true)
 
-**Have an interesting idea? Let's build something meaningful.**
+---
 
-\<br/>
+### 06 / CURRENTLY EXPLORING
 
-*"Innovation begins where curiosity meets execution."*
+- AI-powered cybersecurity applications.
+- Generative AI and intelligent agents.
+- Advanced penetration testing techniques.
+- Computer vision and edge computing.
+- Building useful open-source projects.
 
-\<br/>
+---
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:312E81,100:09090B&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:7C3AED,50:312E81,100:09090B\&height=120\&section=footer)" width="100%"/>
+### 07 / CONNECT
 
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Follow%20my%20work-7C3AED?style=for-the-badge&logo=github)](https://github.com/lucifer14333)
+
+**Open to interesting ideas, collaborations and engineering challenges.**
+
+---
+
+<p align="center">
+  <i>"Curiosity creates possibilities. Engineering makes them real."</i>
+</p>
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:312E81,100:09090B&height=100&section=footer)
