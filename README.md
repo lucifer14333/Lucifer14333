@@ -1,6 +1,6 @@
-![Profile Banner](https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:7C3AED&height=200&section=header&text=LUCIFER&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%7C%20CYBERSECURITY%20%7C%20ENGINEERING&descSize=15&descAlignY=60)
+![Profile Banner](https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:7C3AED&height=200&section=header&text=ANMATHRAJS&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%7C%20CYBERSECURITY%20%7C%20ENGINEERING&descSize=15&descAlignY=60)
 
-<h1 align="center">Lucifer</h1>
+<h1 align="center">ANMATH RAJ S</h1>
 
 <p align="center">
   <b>AI & Cybersecurity Developer</b>
